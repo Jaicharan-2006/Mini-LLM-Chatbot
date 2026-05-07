@@ -3,20 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mini LLM Chatbot</title>
+<title>LEO Assistant</title>
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
 
-<div class="chat-container">
-    <div class="chat-header">🤖 Mini LLM Bot</div>
+<div class="app">
 
-    <div class="chat-box" id="chatBox"></div>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">🤖 LEO</div>
 
-    <div class="input-area">
-        <input type="text" id="userInput" placeholder="Type your message...">
-        <button onclick="sendMessage()">Send</button>
+        <div class="new-chat">+ New Chat</div>
+
+        <div class="chat-list">
+            <div class="chat-item">AI Project</div>
+            <div class="chat-item">College Work</div>
+        </div>
     </div>
+
+    <!-- Main Chat Area -->
+    <div class="main">
+
+        <div class="top-bar">
+            <span>LEO Assistant</span>
+        </div>
+
+        <div class="chat-box" id="chatBox"></div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Type your message...">
+            <button onclick="sendMessage()">➤</button>
+        </div>
+
+    </div>
+
 </div>
 
 <script src="/static/script.js"></script>

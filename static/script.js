@@ -16,7 +16,10 @@ async function sendMessage() {
     addMessage(text, "user");
     userInput.value = "";
 
-    addMessage("Thinking...", "bot");
+    const loading = document.createElement("div");
+    loading.className = "message bot";
+    loading.innerText = "Thinking...";
+    chatBox.appendChild(loading);
 
     const response = await fetch("http://127.0.0.1:5000/chat", {
         method: "POST",
@@ -26,9 +29,7 @@ async function sendMessage() {
 
     const data = await response.json();
 
-    // remove thinking message
-    chatBox.lastChild.remove();
-
+    loading.remove();
     addMessage(data.reply, "bot");
 }
 
